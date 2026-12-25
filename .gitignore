@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.log
+# run outputs (sample results are kept under results/)
+logs/
+*_[0-9]*-[0-9]*.csv
