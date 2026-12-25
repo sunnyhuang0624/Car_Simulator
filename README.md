@@ -1,4 +1,4 @@
-# car_sim: Isaac Sim road and traffic simulator for openpilot
+# Car_Simulator: Isaac Sim road and traffic simulator for openpilot
 
 A road simulator for testing **unmodified openpilot**'s car control (lane keeping, cruise and
 following) on a 3-lane loop road with scripted traffic, rendered in Isaac Sim 5.1. openpilot
@@ -116,4 +116,3 @@ results/       sample run log
 run_isaac.sh, launch_openpilot.sh
 tests/
 ```
-# Car_Simulator
